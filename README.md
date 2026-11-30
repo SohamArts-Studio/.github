@@ -2,7 +2,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="./assets/sohamarts-studio-banner .gif" width="100%" alt="SohamArts Studio">
+  <img src="./assets/sohamarts-studio-banner.gif" width="100%" alt="SohamArts Studio">
 </div>
 <br/>
 
